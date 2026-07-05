@@ -1,0 +1,15 @@
+30
+arguments.sh
+arraymanipulations.sh
+arrays.sh
+case.sh
+file.txt
+forwhileuntill.sh
+function.sh
+functionarguments.sh
+functionreturn.sh
+ifelifelse.sh
+regex.sh
+substring.sh
+variable.sh
+new content
